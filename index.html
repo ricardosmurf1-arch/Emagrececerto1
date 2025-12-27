@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emagrece Certo</title>
+</head>
+<body>
+
+<h1>Emagrece Certo</h1>
+<p>Calcula as calorias que o teu corpo precisa por dia.</p>
+
+<form>
+Idade:<br>
+<input type="number" id="idade"><br>
+Peso (kg):<br>
+<input type="number" id="peso"><br>
+Altura (cm):<br>
+<input type="number" id="altura"><br><br>
+<button type="button" onclick="calcular()">Calcular</button>
+</form>
+
+<p id="resultado"></p>
+
+<script>
+function calcular() {
+  let peso = document.getElementById("peso").value;
+  let altura = document.getElementById("altura").value;
+  let idade = document.getElementById("idade").value;
+
+  let calorias = 10*peso + 6.25*altura - 5*idade + 5;
+  document.getElementById("resultado").innerText =
+    "Calorias diárias aproximadas: " + Math.round(calorias);
+}
+</script>
+
+</body>
+</html>
